@@ -37,23 +37,23 @@ To install MCSF, follow these steps:
 
 ## Configuration
 
-MCSF provides a configuration file named `settings.yml`. This file allows you to customize various aspects of the plugin's behavior, including language settings, filter checks, replacement strings, and more. Refer to the [Configuration](configuration.md) guide for detailed information on each configuration option.
+MCSF provides a configuration file named `settings.yml`. This file allows you to customize various aspects of the plugin's behavior, including language settings, filter checks, replacement strings, and more. Refer to the [Configuration](Setting-configurations) guide for detailed information on each configuration option.
 
 ## Commands
 
-MCSF offers several commands to manage and configure the plugin. These commands provide control over filter settings, player exemptions, reloads, and more. For a complete list of available commands and their usage, refer to the [Commands](commands.md) guide.
+MCSF offers several commands to manage and configure the plugin. These commands provide control over filter settings, player exemptions, reloads, and more. For a complete list of available commands and their usage, refer to the [Commands](Commands-documentation) guide.
 
 ## Permissions
 
-MCSF utilizes permissions to grant or restrict access to its commands and features. By assigning permissions to players or groups, you can define who can manage the plugin's settings, bypass filters, check the filter status, and more. Consult the [Permissions](permissions.md) guide for an overview of all available permissions and their descriptions.
+MCSF utilizes permissions to grant or restrict access to its commands and features. By assigning permissions to players or groups, you can define who can manage the plugin's settings, bypass filters, check the filter status, and more. Consult the [Permissions](Permission-documentation) guide for an overview of all available permissions and their descriptions.
 
 ## Storage Configuration
 
-MCSF supports different storage options for storing filter data, including SQLite and MySQL. The `storage.yml` file allows you to configure the database settings, such as database flavor, username, password, port, and more. Refer to the [Storage Configuration](storage-configuration.md) guide for detailed instructions on configuring the storage options.
+MCSF supports different storage options for storing filter data, including SQLite and MySQL. The `storage.yml` file allows you to configure the database settings, such as database flavor, username, password, port, and more. Refer to the [Storage Configuration](Storage-Configuration) guide for detailed instructions on configuring the storage options.
 
 ## API Usage
 
-MCSF provides an API (Application Programming Interface) that allows developers to interact with the plugin programmatically. This API enables integration with other plugins, customization of filter behavior, and more. The [API Usage](api-usage.md) guide provides detailed information on how to utilize the MCSF API in your own plugins.
+MCSF provides an API (Application Programming Interface) that allows developers to interact with the plugin programmatically. This API enables integration with other plugins, customization of filter behavior, and more. The [API Usage](https://github.com/Jochyoua/MCSF/wiki/McsfStorageType-API-documentation) guide provides detailed information on how to utilize the MCSF API in your own plugins.
 
 ## Troubleshooting
 
