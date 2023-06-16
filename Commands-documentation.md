@@ -1,5 +1,3 @@
-Sure! Here's an eye-catching commands documentation for the MCSF commands:
-
 # MCSF Commands Documentation
 
 MCSF provides a set of powerful commands to manage the chat filtering system, customize settings, and perform administrative tasks. Explore the commands below to unleash the full potential of MCSF!
