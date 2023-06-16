@@ -57,7 +57,7 @@ MCSF provides an API (Application Programming Interface) that allows developers 
 
 ## Troubleshooting
 
-Encountering issues or errors while using MCSF? The [Troubleshooting](troubleshooting.md) guide provides solutions to common problems, error messages, and other troubleshooting tips. If you're facing difficulties, make sure to check this guide for assistance.
+Encountering issues or errors while using MCSF? The [Troubleshooting](Troubleshooting-Guidelines) guide provides solutions to common problems, error messages, and other troubleshooting tips. If you're facing difficulties, make sure to check this guide for assistance.
 
 ## Support
 
