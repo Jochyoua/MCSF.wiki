@@ -65,6 +65,4 @@ If you need further assistance or have any questions, feel free to reach out for
 
 ---
 
-With this documentation, you should
-
- have a comprehensive understanding of MCSF and be able to configure and utilize its features effectively. If you need more specific information or have any further inquiries, please refer to the corresponding sections in this documentation or seek support from the MCSF community. Happy chat filtering and moderation with MCSF!
+With this documentation, you should have a comprehensive understanding of MCSF and be able to configure and utilize its features effectively. If you need more specific information or have any further inquiries, please refer to the corresponding sections in this documentation or seek support from the MCSF community. Happy chat filtering and moderation with MCSF!
