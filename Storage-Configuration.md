@@ -1,5 +1,3 @@
-Sure! Here's an eye-catching documentation for the `storage.yml` configuration in MCSF:
-
 # MCSF Storage Configuration Documentation
 
 The `storage.yml` file is a crucial component of MCSF that allows you to configure the storage settings for your chat filtering system. It defines the database connection details and query information required for MCSF to store and retrieve data efficiently. Let's dive into the key sections of the `storage.yml` file:
