@@ -61,7 +61,7 @@ Encountering issues or errors while using MCSF? The [Troubleshooting](Troublesho
 
 ## Support
 
-If you need further assistance or have any questions, feel free to reach out for support. You can visit the official MCSF website or contact the plugin developers through the provided channels. The [Support](support.md) guide contains information on how to get support for MCSF.
+If you need further assistance or have any questions, feel free to reach out for support. You can visit the official MCSF website or contact the plugin developers through the provided channels. The [Support](Support) guide contains information on how to get support for MCSF.
 
 ---
 
